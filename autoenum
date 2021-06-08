@@ -1,0 +1,48 @@
+#!/usr/bin/python3
+
+import os
+import sys
+
+if len(sys.argv) == 1:
+	print("[+] Usage: autoenum <Target>, <Target2>, <Target3>, <Target4>")
+	sys.exit(0)
+	
+if os.path.isdir('nmap') == False:
+	os.mkdir('nmap')
+
+try:
+	raw_targets = [ x.strip(',') for x in sys.argv[1:] if x ]
+except:
+	print("[+] Usage: autoenum <Target>")
+	sys.exit(0)
+
+
+for target in raw_targets:
+	try:
+		basic = "nmap -p-1000 " + str(target) + " -oA nmap/initial_" + str(target)
+		basic_allports = "nmap -p- " + str(target) + " -oA nmap/initial_allports_" + str(target)
+		aggressive = "nmap -sC -sV -A -p-1000 " + str(target) + " -oA nmap/final_" + str(target)
+		aggressive_allports = "nmap -sC -sV -A -p- " + str(target) + " -oA nmap/final_allports_" + str(target)
+
+		print("[*] Starting Basic Scan On " + target + ":")
+		os.system(basic)
+		print("[+] Basic Scan Completed")
+		print()		
+		
+		print("[*] Starting Basic(All Ports) Scan On " + target + ":")
+		os.system(basic_allports)
+		print("[+] Basic Scan Completed")
+		print()
+
+		print("[*] Starting Aggressive Scan On " + target + ":")
+		os.system(aggressive)
+		print("[+] Aggressive Scan Completed")
+		print()		
+		
+		print("[*] Starting Aggressive(All ports) Scan On " + target + ":")
+		os.system(aggressive_allports)
+		print("[+] Aggressive Scan Completed")
+		print()
+	except:
+		print("[+] Usage: autoenum <Target>, <Target2>, <Target3>, <Target4>")
+		sys.exit(0)
