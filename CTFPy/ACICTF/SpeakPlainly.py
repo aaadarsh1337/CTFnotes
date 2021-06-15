@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # url = http://challenge.acictf.com:48438
+# ;iW!"T44NcWmrx]<10
 
 import requests
 from string import printable
