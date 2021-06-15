@@ -67,7 +67,6 @@ while True:
 				token = session.cookies['auth_token']
 				token_length = len(token)
 				blocks = get_blocks(token)
-				print("\n".join(blocks))
 				if blocks[0] == block_should_be:
 					print("We Got A Hit!")
 					known_data.append(c)
