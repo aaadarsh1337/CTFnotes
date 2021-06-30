@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # url = http://challenge.acictf.com:48438
-# ;iW!"T44NcWmrx]<10
+# ;iW!"T44NcWmrx]<00000000
 
 import requests
 from string import printable
@@ -38,8 +38,8 @@ def determine_block_length():
 		if token_length != 64:
 			break
 
-known_data = list(";iW!")
-start_block_gap = 15
+known_data = list(''';iW!"T44NcWmrx]<''')
+start_block_gap = 31
 
 while True:
 	try:
@@ -52,7 +52,7 @@ while True:
 		token = session.cookies['auth_token']
 		token_length = len(token)
 		blocks = get_blocks(token)
-		block_should_be = blocks[0]
+		block_should_be = blocks[1]
 		print(block_should_be)
 
 		for c in printable:
@@ -67,11 +67,11 @@ while True:
 				token = session.cookies['auth_token']
 				token_length = len(token)
 				blocks = get_blocks(token)
-				if blocks[0] == block_should_be:
+				if blocks[1] == block_should_be:
 					print("We Got A Hit!")
 					known_data.append(c)
 					print("Character: " + c)
-					print(blocks[0])
+					print(blocks[1])
 					break
 			except:
 				continue

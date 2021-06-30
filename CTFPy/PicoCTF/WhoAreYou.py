@@ -6,7 +6,7 @@ import sys
 try:
     url = sys.argv[1]
 except:
-    print("[*] Usage: python3 WhoAreYou.py http://<IP>:<PORT>/")
+    print("[*] Usage: python3 " + sys.argv[0] + " http://<IP>:<PORT>/")
     sys.exit()
 
 headers = {
