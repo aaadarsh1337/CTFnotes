@@ -1,0 +1,1 @@
+# Nmap 7.91 scan initiated Thu Aug 12 20:07:54 2021 as: nmap -p- -oA nmap/initial_allports_10.10.10.245 10.10.10.245

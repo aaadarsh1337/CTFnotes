@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.91 scan initiated Thu Aug 12 20:29:18 2021 as: nmap -sC -sV -A -p- -oA nmap/final_allports_10.10.10.245 10.10.10.245 -->
+<nmaprun scanner="nmap" args="nmap -sC -sV -A -p- -oA nmap/final_allports_10.10.10.245 10.10.10.245" start="1628800158" startstr="Thu Aug 12 20:29:18 2021" version="7.91" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="65535" services="1-65535"/>

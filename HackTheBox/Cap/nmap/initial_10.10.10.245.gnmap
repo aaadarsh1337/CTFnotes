@@ -1,0 +1,4 @@
+# Nmap 7.91 scan initiated Thu Aug 12 20:04:32 2021 as: nmap -p-1000 -oA nmap/initial_10.10.10.245 10.10.10.245
+Host: 10.10.10.245 ()	Status: Up
+Host: 10.10.10.245 ()	Ports: 21/open/tcp//ftp///, 22/open/tcp//ssh///, 80/open/tcp//http///	Ignored State: closed (997)
+# Nmap done at Thu Aug 12 20:07:54 2021 -- 1 IP address (1 host up) scanned in 201.99 seconds
