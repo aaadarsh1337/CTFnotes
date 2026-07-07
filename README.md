@@ -1,1 +1,1 @@
-# Random scripts i wrote for various CTF challenges
+# Random scripts I made for various CTF challenges
