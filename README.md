@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ctf-learning-archive
 
 > From the beginning phase of my cybersecurity journey — messy, practical, and valuable.
@@ -51,3 +52,6 @@ unorganisedCTFnotes-old/
 │   └── Notes related to SSH backdoors and access techniques
 └── autoenum
     └── Automatic enumeration tool or script
+=======
+# Random scripts I made for various CTF challenges
+>>>>>>> oldCTFscripts/master
