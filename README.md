@@ -28,28 +28,31 @@ A polished write-up usually shows only the final solution. This repository prese
 
 It contains the rough notes, shortcuts, commands, observations, and discoveries that helped build my early understanding of cybersecurity.
 
-## Repository structure
+## Repository Structure
 
 ```text
-unorganisedCTFnotes-old/
+ctf-learning-archive/
+├── CTFPy/
+│   └── Python-based CTF notes, scripts, and utilities
 ├── Enum/
-│   └── Enumeration notes and references
+│   └── Enumeration notes, techniques, and references
 ├── HackTheBox/
-│   └── Cap/
-│       └── Notes from the Hack The Box Cap machine
+│   └── Hack The Box machine notes and walkthrough material
+│       └── Cap/
+│           └── Notes from the Cap machine
 ├── PicoCTF/
 │   └── Notes and references from PicoCTF challenges
 ├── Shells/
-│   └── Shell-related commands, payloads, and references
+│   └── Shell commands, payloads, and related references
 ├── TyphoonCon/
 │   └── Notes and material related to TyphoonCon
+├── ACISomething.py
+│   └── Python script created during CTF or security-related experimentation
 ├── Certificate.png
-│   └── Certificate or achievement preserved from this period
-├── README.md
-│   └── Overview of this repository
+│   └── Certificate or achievement from this learning period
 ├── SSHBackDoor.md
-│   └── Notes related to SSH backdoors and access techniques
-└── autoenum
-    └── Automatic enumeration tool or script
-# Random scripts I made for various CTF challenges
->>>>>>> oldCTFscripts/master
+│   └── Notes about SSH backdoors and access techniques
+├── autoenum
+│   └── Automatic enumeration tool or script
+└── README.md
+    └── Overview of the repository
